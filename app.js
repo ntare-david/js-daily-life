@@ -1,17 +1,15 @@
 // Part 1: Variables
-let name = "John";
-let age = 20;
-let favoriteFood = "pizza";
-let studyHoursPerDay = 3;
-
-// Bonus variable
-let isStudent = true;
+let name = "David"; 
+let age = 17;
+let favoriteFood = "pasta";
+let studyHoursPerDay = 6;
 
 // Part 2: Calculations
 let studyHoursPerWeek = studyHoursPerDay * 7;
 let ageInMonths = age * 12;
 
-// Bonus calculation
+// Bonus
+let isStudent = true;
 let ageInDogYears = age * 7;
 
 // Part 3: Output
